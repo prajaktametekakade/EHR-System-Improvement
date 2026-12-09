@@ -1,0 +1,127 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="VUqtcwX0jtf4CkgtyDq7">
+    <mxGraphModel dx="1246" dy="686" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-1" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=23;" value="Reception" vertex="1">
+          <mxGeometry height="250" width="810" x="20" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-8" edge="1" parent="ETX9gFJMPhf1ZPR3Rpva-1" source="ETX9gFJMPhf1ZPR3Rpva-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="ETX9gFJMPhf1ZPR3Rpva-4" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="60" />
+              <mxPoint x="220" y="60" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-3" parent="ETX9gFJMPhf1ZPR3Rpva-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Patient Arrives" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-10" edge="1" parent="ETX9gFJMPhf1ZPR3Rpva-1" source="ETX9gFJMPhf1ZPR3Rpva-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="ETX9gFJMPhf1ZPR3Rpva-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-4" parent="ETX9gFJMPhf1ZPR3Rpva-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Search Patient Record" vertex="1">
+          <mxGeometry height="60" width="120" x="240" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-12" edge="1" parent="ETX9gFJMPhf1ZPR3Rpva-1" source="ETX9gFJMPhf1ZPR3Rpva-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="ETX9gFJMPhf1ZPR3Rpva-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-14" edge="1" parent="ETX9gFJMPhf1ZPR3Rpva-1" source="ETX9gFJMPhf1ZPR3Rpva-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="ETX9gFJMPhf1ZPR3Rpva-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-18" connectable="0" parent="ETX9gFJMPhf1ZPR3Rpva-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.2" y="1" as="geometry">
+            <mxPoint x="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-9" parent="ETX9gFJMPhf1ZPR3Rpva-1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Existing Record Found?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="120" x="405" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-11" parent="ETX9gFJMPhf1ZPR3Rpva-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Use Existing Record" vertex="1">
+          <mxGeometry height="60" width="120" x="580" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-13" parent="ETX9gFJMPhf1ZPR3Rpva-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Create New Patient" vertex="1">
+          <mxGeometry height="60" width="120" x="405" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-51" parent="ETX9gFJMPhf1ZPR3Rpva-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#FDE9E7;strokeColor=#D9534F;fontStyle=1;fontColor=#A61B1B;" value="Pain Point 1&lt;div&gt;Potential Duplicate Patient Record&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="650" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-53" parent="ETX9gFJMPhf1ZPR3Rpva-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;fontStyle=1;fontColor=#234E70;" value="EHR System Improvement – AS-IS Clinical Workflow&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="570" x="90" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="540" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-19" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=23;" value="Nursing" vertex="1">
+          <mxGeometry height="170" width="810" x="20" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-20" parent="ETX9gFJMPhf1ZPR3Rpva-19" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Capture Patient Vitals" vertex="1">
+          <mxGeometry height="60" width="150" x="580" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-21" edge="1" parent="1" source="ETX9gFJMPhf1ZPR3Rpva-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.407;entryY=0.033;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="ETX9gFJMPhf1ZPR3Rpva-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-22" edge="1" parent="1" source="ETX9gFJMPhf1ZPR3Rpva-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ETX9gFJMPhf1ZPR3Rpva-20">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="490" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-25" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=23;" value="Doctor" vertex="1">
+          <mxGeometry height="230" width="810" x="20" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-32" edge="1" parent="ETX9gFJMPhf1ZPR3Rpva-25" source="ETX9gFJMPhf1ZPR3Rpva-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="ETX9gFJMPhf1ZPR3Rpva-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-28" parent="ETX9gFJMPhf1ZPR3Rpva-25" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Review Patient History" vertex="1">
+          <mxGeometry height="60" width="150" x="580" y="81" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-34" edge="1" parent="ETX9gFJMPhf1ZPR3Rpva-25" source="ETX9gFJMPhf1ZPR3Rpva-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="ETX9gFJMPhf1ZPR3Rpva-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-31" parent="ETX9gFJMPhf1ZPR3Rpva-25" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Enter Clinical Notes Manually" vertex="1">
+          <mxGeometry height="60" width="150" x="350" y="81" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-33" parent="ETX9gFJMPhf1ZPR3Rpva-25" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Place Lab Order" vertex="1">
+          <mxGeometry height="60" width="150" x="100" y="81" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-48" edge="1" parent="ETX9gFJMPhf1ZPR3Rpva-25" source="ETX9gFJMPhf1ZPR3Rpva-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="ETX9gFJMPhf1ZPR3Rpva-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-41" parent="ETX9gFJMPhf1ZPR3Rpva-25" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Review Lab Reports" vertex="1">
+          <mxGeometry height="60" width="150" x="580" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-45" parent="ETX9gFJMPhf1ZPR3Rpva-25" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Complete Patient Encounter" vertex="1">
+          <mxGeometry height="60" width="150" x="350" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-50" parent="ETX9gFJMPhf1ZPR3Rpva-25" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#FDE9E7;strokeColor=#D9534F;fontColor=#A61B1B;fontStyle=1" value="Pain Point 2&lt;div&gt;&amp;nbsp; Repetitive Manual Clinical Documentation&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="230" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-30" edge="1" parent="1" source="ETX9gFJMPhf1ZPR3Rpva-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="ETX9gFJMPhf1ZPR3Rpva-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-36" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;" value="Laboratory" vertex="1">
+          <mxGeometry height="200" width="810" x="20" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-40" edge="1" parent="ETX9gFJMPhf1ZPR3Rpva-36" source="ETX9gFJMPhf1ZPR3Rpva-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="ETX9gFJMPhf1ZPR3Rpva-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-37" parent="ETX9gFJMPhf1ZPR3Rpva-36" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Process Lab Order" vertex="1">
+          <mxGeometry height="60" width="150" x="100" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-39" parent="ETX9gFJMPhf1ZPR3Rpva-36" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Upload Lab Results" vertex="1">
+          <mxGeometry height="60" width="150" x="580" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-52" parent="ETX9gFJMPhf1ZPR3Rpva-36" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#FDE9E7;strokeColor=#D9534F;fontColor=#A61B1B;fontStyle=1" value="Pain Point 3&lt;div&gt;&amp;nbsp; Delayed Laboratory Result&amp;nbsp; Review&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="580" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-38" edge="1" parent="1" source="ETX9gFJMPhf1ZPR3Rpva-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="ETX9gFJMPhf1ZPR3Rpva-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ETX9gFJMPhf1ZPR3Rpva-42" edge="1" parent="1" source="ETX9gFJMPhf1ZPR3Rpva-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="ETX9gFJMPhf1ZPR3Rpva-41">
+          <mxGeometry relative="1" x="0.0101" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
